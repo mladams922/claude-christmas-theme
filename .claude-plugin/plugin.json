@@ -1,0 +1,6 @@
+{
+  "name": "christmas",
+  "version": "0.1.0",
+  "description": "A Christmas look: falling snow that piles up as the context fills, a lit tree, string lights, gift-tag messages and soft winter sounds.",
+  "types": "./types/index.d.ts"
+}
